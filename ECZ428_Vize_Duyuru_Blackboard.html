@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ECZ428 Farmasötik Biyoteknoloji – Vize Sınavı Sonuçları</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #f4f6f9;
+    color: #1a1a2e;
+    padding: 32px 16px;
+    max-width: 760px;
+    margin: auto;
+    font-size: 15px;
+    line-height: 1.7;
+  }
+
+  /* Header */
+  .header {
+    background: linear-gradient(135deg, #1a3a5c 0%, #2563a8 100%);
+    color: white;
+    border-radius: 10px;
+    padding: 28px 32px;
+    margin-bottom: 28px;
+  }
+  .header .kurs { font-size: 13px; opacity: 0.8; letter-spacing: 1px; text-transform: uppercase; margin-bottom: 6px; }
+  .header h1 { font-size: 22px; font-weight: 700; margin-bottom: 6px; }
+  .header .meta { font-size: 13px; opacity: 0.75; }
+
+  /* Stat cards */
+  .stats-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 14px;
+    margin-bottom: 28px;
+  }
+  .stat-card {
+    background: white;
+    border-radius: 8px;
+    padding: 18px 14px;
+    text-align: center;
+    box-shadow: 0 1px 6px rgba(0,0,0,0.08);
+  }
+  .stat-card .value {
+    font-size: 26px;
+    font-weight: 700;
+    color: #2563a8;
+    display: block;
+  }
+  .stat-card .label {
+    font-size: 12px;
+    color: #6b7280;
+    margin-top: 4px;
+  }
+
+  /* Score band table */
+  .band-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 28px;
+    background: white;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 1px 6px rgba(0,0,0,0.08);
+  }
+  .band-table thead tr { background: #1a3a5c; color: white; }
+  .band-table th { padding: 11px 16px; text-align: left; font-size: 13px; }
+  .band-table td { padding: 10px 16px; font-size: 14px; border-bottom: 1px solid #f0f0f0; }
+  .band-table tr:last-child td { border-bottom: none; }
+  .band-dot { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: 8px; vertical-align: middle; }
+
+  /* Section blocks */
+  .section {
+    background: white;
+    border-radius: 8px;
+    padding: 22px 26px;
+    margin-bottom: 22px;
+    box-shadow: 0 1px 6px rgba(0,0,0,0.08);
+  }
+  .section h2 {
+    font-size: 16px;
+    font-weight: 700;
+    color: #1a3a5c;
+    margin-bottom: 14px;
+    padding-bottom: 8px;
+    border-bottom: 2px solid #e5eaf3;
+  }
+
+  /* Topic pills */
+  .topic-list { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 6px; }
+  .topic-pill {
+    background: #eef3fb;
+    color: #1a3a5c;
+    border-radius: 20px;
+    padding: 5px 14px;
+    font-size: 13px;
+    font-weight: 500;
+  }
+  .topic-pill.warn { background: #fff3cd; color: #7c5a00; }
+
+  /* Action list */
+  .action-list { list-style: none; padding: 0; }
+  .action-list li {
+    padding: 9px 0 9px 28px;
+    position: relative;
+    border-bottom: 1px solid #f4f4f4;
+    font-size: 14px;
+    color: #333;
+  }
+  .action-list li:last-child { border-bottom: none; }
+  .action-list li::before {
+    content: "→";
+    position: absolute;
+    left: 0;
+    color: #2563a8;
+    font-weight: 700;
+  }
+
+  /* Info / tip box */
+  .tip-box {
+    background: #f0f7ff;
+    border-left: 4px solid #2563a8;
+    border-radius: 6px;
+    padding: 14px 18px;
+    font-size: 14px;
+    color: #1a3a5c;
+    margin-top: 10px;
+  }
+
+  /* Footer */
+  .footer {
+    text-align: center;
+    font-size: 12px;
+    color: #9ca3af;
+    margin-top: 36px;
+    padding-top: 16px;
+    border-top: 1px solid #e5e7eb;
+  }
+
+  @media(max-width: 560px) {
+    .stats-grid { grid-template-columns: repeat(2, 1fr); }
+  }
+</style>
+</head>
+<body>
+
+<!-- Header -->
+<div class="header">
+  <div class="kurs">ECZ428 · Farmasötik Biyoteknoloji · 4. Sınıf</div>
+  <h1>Vize Sınavı Sonuçları</h1>
+  <div class="meta">Sınav tarihi: 16 Nisan 2026 &nbsp;|&nbsp; Toplam soru: 40 &nbsp;|&nbsp; Katılım: 53 öğrenci</div>
+  <div class="meta" style="margin-top:10px; opacity:0.9; font-size:14px;">Dr. Ersin Gündeğer &nbsp;|&nbsp; Eczacılık Fakültesi, İstanbul Sağlık ve Teknoloji Üniversitesi</div>
+</div>
+
+<!-- İstatistik kartları -->
+<div class="stats-grid">
+  <div class="stat-card">
+    <span class="value">74,5</span>
+    <div class="label">Sınıf Ortalaması (%)</div>
+  </div>
+  <div class="stat-card">
+    <span class="value">%94,3</span>
+    <div class="label">Geçme Oranı (≥ 60 puan)</div>
+  </div>
+  <div class="stat-card">
+    <span class="value">92,5</span>
+    <div class="label">En Yüksek Puan (%)</div>
+  </div>
+  <div class="stat-card">
+    <span class="value">57,5</span>
+    <div class="label">En Düşük Puan (%)</div>
+  </div>
+</div>
+
+<!-- Puan dağılımı -->
+<div class="section">
+  <h2>Puan Dağılımı</h2>
+  <table class="band-table">
+    <thead>
+      <tr>
+        <th>Puan Aralığı</th>
+        <th>Öğrenci Sayısı</th>
+        <th>Oran</th>
+        <th>Değerlendirme</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="band-dot" style="background:#15803d;"></span>85 – 100</td>
+        <td>4</td>
+        <td>%7,5</td>
+        <td>Pekiyi</td>
+      </tr>
+      <tr>
+        <td><span class="band-dot" style="background:#2563a8;"></span>75 – 84</td>
+        <td>24</td>
+        <td>%45,3</td>
+        <td>İyi</td>
+      </tr>
+      <tr>
+        <td><span class="band-dot" style="background:#d97706;"></span>60 – 74</td>
+        <td>22</td>
+        <td>%41,5</td>
+        <td>Orta</td>
+      </tr>
+      <tr>
+        <td><span class="band-dot" style="background:#dc2626;"></span>0 – 59</td>
+        <td>3</td>
+        <td>%5,7</td>
+        <td>Geçemedi</td>
+      </tr>
+    </tbody>
+  </table>
+  <p style="font-size:13px; color:#6b7280;">Sınıfın büyük çoğunluğu (%94,3) dersin geçme barajını aşmıştır. Puan yüzdesi: (Doğru sayısı / 40) × 100 formülüyle hesaplanmıştır.</p>
+</div>
+
+<!-- Güçlü konular -->
+<div class="section">
+  <h2>Genel Olarak İyi Sonuç Alınan Konular</h2>
+  <p style="margin-bottom:12px; color:#374151; font-size:14px;">Aşağıdaki konularda sınıf genelinde başarı oranı yüksek bulunmuştur:</p>
+  <div class="topic-list">
+    <span class="topic-pill">Biyoteknolojik ürünlerde upstream işlemler</span>
+    <span class="topic-pill">mAb Downstream Saflaştırma</span>
+    <span class="topic-pill">Protein Karakterizasyonu</span>
+    <span class="topic-pill">Biyoreaktör Temelleri</span>
+    <span class="topic-pill">siRNA/ASO Mekanizması</span>
+    <span class="topic-pill">Nanopartikül Formulasyon</span>
+  </div>
+</div>
+
+<!-- Tekrar gereken konular -->
+<div class="section">
+  <h2>Tekrar Edilmesi Önerilen Konular</h2>
+  <p style="margin-bottom:12px; color:#374151; font-size:14px;">Sınav analizi, bazı konularda kavram yanılgılarının yaygın olduğunu göstermiştir. Bu alanlara ders dışında ekstra zaman ayırmanız önerilmektedir:</p>
+  <div class="topic-list">
+    <span class="topic-pill warn">Gen Tedavisi Vektörleri (AAV / Adenoviral / Lentiviral – Farklar)</span>
+    <span class="topic-pill warn">Antikor Biyolojisi (Fc vs. Fab – Efektör Fonksiyonlar)</span>
+    <span class="topic-pill warn">GalNAc-ASGPR Karaciğer Hedefleme Mekanizması</span>
+    <span class="topic-pill warn">CRISPR/Cas9 DNA Onarım Yolları (NHEJ ve HDR)</span>
+    <span class="topic-pill warn">RNA Terapötikleri (saRNA, mRNA stabilizasyon, ISS-N1)</span>
+    <span class="topic-pill warn">Biyomoleküler Korona ve İn Vivo Farmakokinetik</span>
+  </div>
+  <div class="tip-box" style="margin-top:16px;">
+    <strong>İpucu:</strong> Özellikle gen tedavisi vektörlerinde "epizomik kalma" ile "uzun süreli gen ekspresyonu" kavramları sık karıştırılmaktadır. Bu ayrımı ders kitapları/Literatürden teyit ediniz.
+  </div>
+</div>
+
+<!-- Önümüzdeki süreçte -->
+<div class="section">
+  <h2>Bundan Sonra Ne Yapmalısınız?</h2>
+  <ul class="action-list">
+    <li>Yukarıda listelenen konular için ders slaytlarını ve önerilen kaynakları/literatür araştırmalarınızı tekrar gözden geçiriniz.</li>
+    <li>Kavram soruları için yalnızca tanımı ezberlemek yerine mekanizmayı ve klinik/pratik bağlamı anlamaya çalışınız.</li>
+    <li>Herhangi bir soruya itirazınız ya da merak ettiğiniz bir konu varsa ders saatlerinde ya da <em>e-posta yoluyla</em> iletişime geçebilirsiniz.</li>
+    <li>Final sınavı tüm dönem konularını kapsayacaktır; vize konularını pekiştirerek devam etmeniz önerilir.</li>
+  </ul>
+</div>
+
+<!-- Teşvik mesajı -->
+<div class="section" style="background: linear-gradient(135deg, #f0f7ff 0%, #e8f4fd 100%); border-left: 4px solid #2563a8;">
+  <h2 style="border-color: #b8d4f0;">Genel Değerlendirme</h2>
+  <p style="font-size:14px; color:#1a3a5c; line-height:1.8;">
+    Sınıf olarak <strong>sınav ortalamanız oldukça başarılı</strong> bir tablo ortaya koymaktadır. Farmasötik Biyoteknoloji, hızla gelişen bir alan olduğundan sorular yalnızca bilgi tekrarını değil, kavramları yeni bağlamlarda uygulayabilme becerisini ölçmeye yöneliktir. Zorlandığınız konular üzerinde çalışmaya devam ederseniz final sınavında çok daha güçlü bir performans sergileyeceğinizden eminiz.
+    <br><br>
+    Başarılarınızın devamını dilerim.
+    <br><br>
+    <strong>Dr. Ersin Gündeğer</strong><br>
+    <span style="font-size:13px; opacity:0.8;">ECZ428 Farmasötik Biyoteknoloji Dersi Koordinatörü<br>Eczacılık Fakültesi, İstanbul Sağlık ve Teknoloji Üniversitesi</span>
+  </p>
+</div>
+
+<div class="footer">
+  ECZ428 Farmasötik Biyoteknoloji &nbsp;·&nbsp; İstanbul Sağlık ve Teknoloji Üniversitesi, Eczacılık Fakültesi &nbsp;·&nbsp; 2025–2026 Bahar Dönemi
+</div>
+
+</body>
+</html>
